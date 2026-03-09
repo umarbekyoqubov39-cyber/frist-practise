@@ -5,7 +5,7 @@
 
 .grid-container {
     display: grid;
-    gap: 1em;
+    gap: 2em;
     grid-auto-columns: 300px ;
     grid-auto-rows: 300px;
     grid-template-areas: "box1 box1 box2 box2 box3 "
@@ -19,6 +19,10 @@
     background-color: blue;
 }
 body{
+    background-image: url('https://i01.fotocdn.net/s217/8bf3bdd00b676ffd/public_pin_l/2955281913.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
       font-family: 'Inter', sans-serif;
     min-height: 100dvh;
     display: flex;
@@ -36,6 +40,7 @@ body{
 }
 
 .grid-items {
+    border-radius: 16px;
     font-family: 'inter';
     font-weight: 800;
     font-size: 30px;
@@ -43,8 +48,17 @@ body{
  display: flex;
  align-items: center;
  justify-content: center;
+ transition: transform 0.5s;
     
 }
+.grid-items:hover{
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    transform: translateY(-20px);
+    border: 5px solid purple;
+    cursor: pointer;
+    
+}
+
 
 .grid-items:nth-child(1){
     background-image: url('https://avatars.mds.yandex.net/get-altay/15608211/2a00000198988cf54412518a997994dcb558/orig');
