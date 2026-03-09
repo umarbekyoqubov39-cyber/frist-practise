@@ -1,0 +1,94 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+
+
+.grid-container {
+    display: grid;
+    gap: 1em;
+    grid-auto-columns: 300px ;
+    grid-auto-rows: 300px;
+    grid-template-areas: "box1 box1 box2 box2 box3 "
+                         "box1 box1  box4 box5 box5";
+}
+.grid-items {
+    background-image: url('https://i.ytimg.com/vi/akuP7bHN1TM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSignMA8=&rs=AOn4CLCY1W0B6NiP4dE0X60DNZFTGa7Gbw');
+  background-size: cover;
+    
+    background-position: center;
+    background-color: blue;
+}
+body{
+      font-family: 'Inter', sans-serif;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+}
+.gredients{
+  background-image: linear-gradient(to bottom,rgb(0, 0, 80), blue,rgb(143, 143, 238), white,red);
+
+
+  -webkit-background-clip: text;
+  color: transparent;
+
+}
+
+.grid-items {
+    font-family: 'inter';
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 90px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+    
+}
+
+.grid-items:nth-child(1){
+    background-image: url('https://avatars.mds.yandex.net/get-altay/15608211/2a00000198988cf54412518a997994dcb558/orig');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid-items:nth-child(2){
+    background-image: url('https://nws.cdn.najottalim.uz/main-server/posts/62b90fc2-187c-4fa5-9dd0-917dc7e5dc2f.jpg');
+        background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid-items:nth-child(3){
+    background-image: url('https://avatars.mds.yandex.net/get-altay/6249106/2a0000018229a94e30ca115651e7a6ec4f11/XXL_height');
+            background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid-items:nth-child(4){
+    background-image: url('https://nws.cdn.najottalim.uz/main-server/posts/b9a6af9e-9bb4-451c-a29f-5d48deb4fdc3.jpg');
+                background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid-items:nth-child(5){
+    background-image: url('https://avatars.mds.yandex.net/get-altay/7179902/2a00000183843d93da1be2d01ef83204daf2/orig');
+                    background-repeat: no-repeat;
+    background-size: cover;
+}
+@media(max-width:1600px){
+    .grid-container{
+            grid-template-areas: "box1 box1 box2  box3 "
+                                 "box1 box1  box4 box5 ";
+    }
+}
+@media(max-width:1285px){
+    .grid-container{
+            grid-template-areas: "box1 box1 box2"
+                                 "box1 box1 box4"
+                                 "box3 box5 box5" ;
+    }
+}
+@media(max-width:1285px){
+    .grid-container{
+            grid-template-areas: "box1 box2"
+                                 "box3 box2"
+                                 "box3 box5" 
+                                 "box4 box5";
+    }
+}
